@@ -6,6 +6,27 @@ The project was developed as a group project at Developer Akademie.
 
 ## Preview
 
+## My Contribution
+
+As part of this team project, I was responsible for designing and implementing the following parts of the application:
+
+### Login Page
+- Design and implementation of the login interface
+- Styling and layout of the login form
+- Integration of the JOIN branding
+
+### Sign Up Page
+- Design and implementation of the registration interface
+- Styling and layout of the signup form
+
+### JOIN Logo
+- Design of the JOIN logo
+- Integration of the logo into the application
+
+**My focus:** Frontend design, user interface development, and responsive implementation.
+
+
+
 ### Summary
 
 ![JOIN Summary dashboard](./assets/img/summary.png)
